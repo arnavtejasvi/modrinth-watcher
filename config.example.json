@@ -1,0 +1,11 @@
+{
+  "resend_api_key": "YOUR_RESEND_API_KEY_HERE",
+  "to_email": "you@gmail.com",
+  "mods": [
+    {
+      "slug": "your-mod-slug",
+      "name": "Your Mod Name"
+    }
+  ],
+  "poll_interval_seconds": 300
+}
